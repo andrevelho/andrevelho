@@ -1,0 +1,32 @@
+# André Velho — site pessoal
+
+Site estático em português, com apresentação profissional, história das empresas SAGTur e SagPay, áreas de atuação e conquistas. HTML, CSS e JavaScript, sem dependências ou processo de build.
+
+## Publicação no GitHub Pages
+
+1. Criar o repositório público `andrevelho` na conta `andrevelho`.
+2. Enviar os arquivos deste projeto para a branch `main`, incluindo `.github/workflows/pages.yml` e a pasta `public`.
+3. No repositório, acessar **Settings → Pages → Build and deployment → Source** e selecionar **GitHub Actions**.
+4. Em **Actions**, executar o workflow **Publicar site no GitHub Pages**, ou fazer um novo commit na branch `main`.
+5. Aguardar a conclusão do workflow. Endereço esperado após publicação: https://andrevelho.github.io/andrevelho/.
+
+O arquivo `.openai/hosting.json` é apenas configuração local da prévia e não faz parte da publicação. O workflow publica somente `public/`.
+
+## Atualização
+
+- Textos e links: `public/index.html`.
+- Aparência e versão para celular: `public/styles.css`.
+- Menu e ano do rodapé: `public/script.js`.
+- Foto e logos: `public/assets/`.
+
+Para visualizar localmente, servir a pasta `public` com um servidor estático. O site funciona sem cookies próprios, analytics, formulários, banco de dados ou chamadas a APIs.
+
+## Conteúdo editorial
+
+O texto em primeira pessoa é uma proposta editorial para revisão do titular. A criação das empresas foi informada por André. As informações gerais de gestão, reservas, vendas, financeiro e início da SAGTur em 2019 foram conferidas em https://www.sagtur.com.br/ em 12/12/2026. A SagPay foi descrita apenas como empresa voltada a pagamentos online, conforme nome, logo e orientação fornecidos pelo titular; não foram adicionadas alegações sobre taxas, meios de pagamento, parceiros ou autorização regulatória.
+
+Não foram incluídos dados financeiros, metas internas, informações de clientes, endereço, telefone ou e-mail pessoal, documentos, dados de saúde ou detalhes familiares. A foto e os logos foram fornecidos para este site e foram reexportados sem os metadados das imagens originais.
+
+Os links de contato levam aos canais institucionais das empresas e ao perfil GitHub de André. Diplomas, prêmios, estatísticas, depoimentos e certificações não foram inventados. Não foi incluído código interno das empresas.
+
+Foto e marcas pertencem aos respectivos titulares; não há licença para reutilização por terceiros.
