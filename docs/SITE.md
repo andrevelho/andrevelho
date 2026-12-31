@@ -34,4 +34,4 @@ Foto e marcas pertencem aos respectivos titulares; não há licença para reutil
 
 ## Memórias por ano
 
-A seção Memórias reúne os lemas, palavras e reflexões de 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. A meta SAGTur 10X para dezembro de 2030 é apresentada como objetivo futuro, conforme o texto enviado pelo titular. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
+A seção Memórias reúne os lemas, palavras e reflexões de 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
