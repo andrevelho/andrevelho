@@ -25,9 +25,13 @@ Para visualizar localmente, servir a pasta `public` com um servidor estático. O
 
 O texto em primeira pessoa é uma proposta editorial para revisão do titular. A criação das empresas foi informada por André. As informações gerais de gestão, reservas, vendas, financeiro e início da SAGTur em 2019 foram conferidas em https://www.sagtur.com.br/ em 12/12/2026. A SagPay foi descrita apenas como empresa voltada a pagamentos online, conforme nome, logo e orientação fornecidos pelo titular; não foram adicionadas alegações sobre taxas, meios de pagamento, parceiros ou autorização regulatória.
 
-Não foram incluídos dados financeiros, metas internas, informações de clientes, endereço, telefone pessoal, documentos, dados de saúde ou detalhes familiares. A foto e os logos foram fornecidos para este site e foram reexportados sem os metadados das imagens originais.
+Não foram incluídos dados financeiros privados, informações de clientes, endereço, telefone pessoal, documentos, dados de saúde ou detalhes familiares. A foto e os logos foram fornecidos para este site e foram reexportados sem os metadados das imagens originais.
 
 Os contatos e redes publicados foram autorizados por André: e-mail andrej.velho@gmail.com, Instagram @andrej.velho, LinkedIn e GitHub, além dos canais institucionais das empresas. A formação em andamento também foi informada e autorizada pelo titular: Ciência da Computação na Unisul, 5º semestre, previsão de conclusão em 2028, e curso de inglês na Cultura Inglesa. Diplomas, prêmios, estatísticas, depoimentos e certificações não foram inventados. Não foi incluído código interno das empresas.
 
 Foto e marcas pertencem aos respectivos titulares; não há licença para reutilização por terceiros.
 
+
+## Memórias por ano
+
+A seção Memórias reúne os lemas, palavras e reflexões de 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. A meta SAGTur 10X para dezembro de 2030 é apresentada como objetivo futuro, conforme o texto enviado pelo titular. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
