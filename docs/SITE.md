@@ -34,10 +34,12 @@ Foto e marcas pertencem aos respectivos titulares; não há licença para reutil
 
 ## Memórias por ano
 
-A seção Memórias reúne os lemas, palavras e reflexões de 2023, 2024, 2025, 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
+A seção Memórias reúne os lemas, palavras e reflexões de 2022, 2023, 2024, 2025, 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
 
 O lema de 2025 foi fornecido pelo titular. O fechamento e a palavra ESTRUTURAÇÃO são uma síntese editorial baseada no guia de planejamento de 2025 consultado a pedido de André, com referências gerais à evolução profissional e pessoal.
 
 O painel de 2024 preserva o lema e a expressão escolhida pelo titular para orientar aquele ano. CONCRETIZAÇÃO é uma palavra-síntese editorial, distinta da expressão original. O resumo foi elaborado a pedido de André a partir do guia de 2024, com referências gerais às entregas profissionais e ao amadurecimento pessoal.
 
 O painel de 2023 inclui o lema e a palavra GENEROSIDADE fornecidos por André. O fechamento é uma síntese editorial dos registros disponíveis do guia de 2023, com referências gerais à presença, à convivência, à organização e à evolução profissional.
+
+O painel de 2022 mantém o lema de André, incluindo a autoria. CORAGEM é uma palavra-síntese editorial. O fechamento se baseia nas realizações e na revisão anual registradas no guia de 2022, com referências gerais à dedicação profissional, à evolução do produto e às conquistas do cotidiano.
