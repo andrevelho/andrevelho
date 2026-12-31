@@ -34,6 +34,8 @@ Foto e marcas pertencem aos respectivos titulares; não há licença para reutil
 
 ## Memórias por ano
 
-A seção Memórias reúne os lemas, palavras e reflexões de 2025, 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
+A seção Memórias reúne os lemas, palavras e reflexões de 2024, 2025, 2026 e 2027 fornecidos e autorizados por André para publicação em 31/12/2026. Os anos são organizados em painéis que podem ser abertos e fechados; 2026 aparece aberto inicialmente.
 
 O lema de 2025 foi fornecido pelo titular. O fechamento e a palavra ESTRUTURAÇÃO são uma síntese editorial baseada no guia de planejamento de 2025 consultado a pedido de André, com referências gerais à evolução profissional e pessoal.
+
+O painel de 2024 preserva o lema e a expressão escolhida pelo titular para orientar aquele ano. CONCRETIZAÇÃO é uma palavra-síntese editorial, distinta da expressão original. O resumo foi elaborado a pedido de André a partir do guia de 2024, com referências gerais às entregas profissionais e ao amadurecimento pessoal.
